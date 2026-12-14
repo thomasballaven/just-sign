@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+music/
+*.mp3
+frontend/assets/
+.DS_Store
